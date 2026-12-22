@@ -1,0 +1,14 @@
+.learning-progress { margin: 1rem 0; font-size: .85rem; color: #52634c; }
+.learning-progress > div { display: flex; justify-content: space-between; align-items: baseline; gap: .75rem; margin-bottom: .45rem; }
+.learning-progress progress { display:block; width:100%; height:8px; border:0; border-radius:5px; overflow:hidden; background:#e3e6d9; accent-color:#56754b; }
+.learning-progress progress::-webkit-progress-bar { background:#e3e6d9; }
+.learning-progress progress::-webkit-progress-value { background:#56754b; }
+.learning-progress progress::-moz-progress-bar { background:#56754b; }
+.level-locked .level-art { filter:saturate(.35); opacity:.7; }
+.locked-label { display:inline-flex; align-items:center; gap:.5rem; color:#52634c; padding:.7rem 0; font-weight:600; }
+.object-stages { display:flex; flex-wrap:wrap; gap:.4rem; margin:.9rem 0; }
+.object-stages span { font-size:.75rem; color:#576357; padding:.3rem .55rem; border:1px solid #c9d0c1; border-radius:4px; }
+.object-stages .done { background:#e1ead1; border-color:#a9bd95; color:#365b40; }
+.object-stages .done::before { content:'✓ '; }
+#save-round-status { font-size:.88rem; margin:.7rem 0 0; color:#365b40; }
+#round-next[hidden], #save-round[hidden] { display:none!important; }

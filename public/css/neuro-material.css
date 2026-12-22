@@ -1,0 +1,42 @@
+.lesson [hidden]{display:none!important}
+.lesson .back,.lesson-summary .back{margin-bottom:16px}
+.lesson-heading{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:28px}
+.lesson-heading .eyebrow{margin-bottom:10px}
+.lesson-heading h1,.lesson-summary h1{font-family:Georgia,serif;font-weight:400;letter-spacing:-.045em;font-size:clamp(2.5rem,5vw,4.2rem)}
+.lesson-heading h1 span{color:#72915b}
+.lesson-heading div>p:last-child{color:var(--muted);margin-top:12px}
+.lesson-steps{display:flex;gap:18px;list-style:none;padding:0;margin:0 0 5px;font-size:.82rem;color:var(--muted);font-weight:600;flex-wrap:wrap}
+.lesson-steps li{padding-bottom:7px;border-bottom:2px solid transparent}
+.lesson-steps [aria-current]{border-color:var(--green);color:var(--green)}
+.lesson-spread{display:grid;grid-template-columns:minmax(0, .88fr) minmax(0,1.12fr);gap:28px;align-items:start}
+.lesson-picture,.lesson-summary figure{margin:0;padding:16px;background:#e0e8d1;border:1px solid #c4d1b5;border-radius:10px}
+.lesson-photo{position:relative;aspect-ratio:1;display:grid;place-items:center;background:#cfdabf;overflow:hidden;border-radius:4px}
+.lesson-photo img{width:100%;height:100%;object-fit:contain;position:absolute;inset:0}
+.lesson-photo p{padding:20px;text-align:center}
+.lesson-picture figcaption{display:flex;justify-content:space-between;gap:12px;color:#486044;font-size:.82rem;font-weight:600;padding:13px 2px 0}
+.lesson-reading{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:clamp(22px,4vw,42px);min-width:0}
+.lesson-kicker{color:#56704e;letter-spacing:.09em;text-transform:uppercase;font-weight:700;font-size:.75rem;margin-bottom:10px}
+.lesson-reading h2{font-size:clamp(2rem,4vw,3.2rem);font-family:Georgia,serif;font-weight:400;margin-bottom:14px}
+.lesson-say{font-size:.84rem;min-height:42px}
+.lesson-explanation{white-space:pre-line;overflow-wrap:anywhere;font-size:clamp(1.05rem,2vw,1.23rem);line-height:1.8;margin-top:20px}
+.lesson-audio{border-top:1px solid var(--line);margin-top:28px;padding-top:22px}
+.lesson-audio h3{font-size:1.15rem;margin-bottom:6px}
+.lesson-audio p,.lesson-film-copy>p:last-child,.lesson-end p,.lesson-note{font-size:.9rem;color:var(--muted)}
+.lesson-audio audio{display:block;width:100%;margin-top:14px;min-width:0}
+.lesson-audio .lesson-say{margin-top:12px}
+.lesson-speech-status:not(:empty){margin-top:8px}
+.lesson-empty{color:var(--muted);background:#f1eee3;padding:12px;border-radius:6px;margin-top:12px;font-size:.9rem}
+.lesson-film{display:grid;grid-template-columns:minmax(0, .75fr) minmax(0,1.25fr);gap:30px;align-items:center;margin-top:36px;padding:28px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.lesson-film-copy h2{font-family:Georgia,serif;font-weight:400;font-size:2rem;margin-bottom:12px}
+.lesson-film video{display:block;width:100%;aspect-ratio:16/9;background:#253c30;border-radius:8px;object-fit:contain}
+.lesson-video-empty{display:grid;place-content:center;justify-items:center;text-align:center;gap:8px;min-height:190px;border:1px dashed #a7b69c;border-radius:8px;padding:20px;color:var(--muted)}
+.lesson-end{display:flex;justify-content:space-between;align-items:center;gap:24px;padding-top:28px}
+.lesson-end h2{font-size:1.3rem;margin-bottom:6px}
+.lesson-summary-sheet{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);align-items:center;gap:32px;padding:clamp(20px,4vw,42px);border:1px solid var(--line);background:var(--white);border-radius:10px}
+.lesson-summary-sheet h1{margin-bottom:16px}
+.lesson-summary-list{list-style:none;padding:0;margin:22px 0;color:var(--green);font-weight:600}
+.lesson-summary-list li{border-bottom:1px solid var(--line);padding:10px 0}
+.lesson-summary figure img{aspect-ratio:1;width:100%;object-fit:contain;background:#cfdabf;border-radius:4px}
+.lesson-summary figcaption{font-size:.85rem;color:var(--muted);margin-top:12px}
+.lesson-note{margin-top:14px}
+@media(max-width:760px){.lesson-heading,.lesson-end{align-items:start;flex-direction:column;gap:14px}.lesson-spread,.lesson-film,.lesson-summary-sheet{grid-template-columns:1fr;gap:18px}.lesson-picture{width:min(100%,440px);justify-self:center}.lesson-photo{aspect-ratio:4/3}.lesson-film{margin-top:24px;padding:22px 0}.lesson-end .button{width:100%}.lesson-summary figure{width:min(100%,350px);justify-self:center}.lesson-heading h1{overflow-wrap:anywhere}}

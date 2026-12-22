@@ -1,0 +1,60 @@
+/* Styles scoped to Jigsaw; retain Module 02 tokens. */
+.jig-game [hidden] {display:none!important}
+.jig-game {max-width:1020px;margin:auto}
+.jig-game .back {margin-bottom:16px}
+.jig-heading {display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:24px}
+.jig-heading h1 {font-size:clamp(2.1rem,4vw,3.5rem)}
+.jig-heading h1 span {color:#82965e}
+.jig-heading .eyebrow {margin-bottom:8px}
+.jig-heading p:last-child {color:var(--muted);margin-top:8px}
+.jig-switch {font-size:.87rem;color:var(--green);text-decoration:underline;text-underline-offset:4px;white-space:nowrap;padding:10px 0}
+.jig-workspace {display:grid;grid-template-columns:minmax(0,1fr) 292px;gap:22px;align-items:start}
+.jig-stage,.jig-card {min-width:0;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:16px}
+.jig-toolbar,.jig-actions,.jig-card-heading,.jig-board-label {display:flex;align-items:center;justify-content:space-between;gap:8px}
+.jig-toolbar {flex-wrap:wrap;margin-bottom:14px}
+.jig-toolbar label,.jig-board-label {font-size:.86rem;font-weight:650}
+.jig-toolbar select {padding:7px;min-height:44px}
+.jig-toolbar .button {min-height:44px;padding:8px 12px;font-size:.85rem}
+.jig-board-label {margin:0 auto 8px;max-width:600px}
+.jig-board-label label {font-weight:500;color:var(--muted);display:flex;align-items:center;gap:6px}
+.jig-board-label input {accent-color:var(--green);width:18px;height:18px}
+.jig-board-wrap {position:relative;max-width:600px;margin:auto;background:#e4e9da;border:1px solid #a6b49a;border-radius:5px;overflow:hidden}
+#jigsaw-board {width:100%;height:auto;display:block;aspect-ratio:1;touch-action:manipulation;cursor:crosshair}
+#jigsaw-board:focus-visible {outline:3px solid #996226;outline-offset:-4px}
+.jig-overlay {position:absolute;inset:0;display:grid;place-items:center;text-align:center;background:#e9eddf;padding:18px}
+.jig-overlay h2 {font-size:1.45rem}
+.jig-overlay p {margin:10px 0 16px;color:var(--muted)}
+.jig-status {margin:10px 0 12px;color:var(--muted);font-size:.86rem;min-height:2.8em}
+.jig-tray-panel {padding:14px}
+.jig-tray {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:12px 0 0}
+.jig-piece {display:grid;place-items:center;background:#f2f1e7;border:1px solid #d9ddce;border-radius:5px;min-width:0;aspect-ratio:1;cursor:grab;touch-action:none;padding:2px}
+.jig-piece canvas {width:100%;height:auto;display:block;pointer-events:none}
+.jig-piece[aria-pressed=true] {border:2px solid var(--green);background:#dce7c8}
+.jig-piece.is-hint {border:2px solid #996226;background:#f4e2c2}
+.jig-piece:active {cursor:grabbing}
+.jig-sidebar {display:grid;gap:14px;min-width:0}
+.jig-card-heading h2 {font-size:1.04rem;letter-spacing:-.02em}
+.jig-card-heading span {font-size:.8rem;color:var(--muted)}
+.jig-card-heading strong {font-size:1.25rem;color:var(--green)}
+#jigsaw-progress {display:block;width:100%;height:10px;appearance:none;border:0;border-radius:6px;overflow:hidden;background:#e3e8da;margin:12px 0 8px}
+#jigsaw-progress::-webkit-progress-bar {background:#e3e8da}
+#jigsaw-progress::-webkit-progress-value {background:#658052;transition:width .2s}
+#jigsaw-progress::-moz-progress-bar {background:#658052}
+.jig-card p,.jig-tray-panel p {font-size:.82rem;color:var(--muted);line-height:1.55}
+.jig-metrics {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
+.jig-metrics span {display:block;font-size:.73rem;color:var(--muted)}
+.jig-metrics strong {display:block;font-size:1.2rem;font-variant-numeric:tabular-nums}
+.jig-reference img {width:100%;height:auto;aspect-ratio:1;object-fit:cover;margin:12px 0;border-radius:5px}
+.jig-reference .button {width:100%;margin-bottom:8px}
+.jig-help summary {font-weight:650;font-size:.88rem;cursor:pointer}
+.jig-help p {margin-top:9px}
+.jig-success {border-top:1px solid var(--line);padding-top:16px;margin-top:16px}
+.jig-success h2 {font-family:Georgia,serif;font-size:1.8rem;font-weight:normal;margin:8px 0}
+.jig-success p {margin-bottom:12px;color:var(--muted)}
+.jig-ghost {position:fixed;pointer-events:none;z-index:1000;transform:translate(-50%,-50%);filter:drop-shadow(0 3px 4px #263c3040)}
+@media(max-width:820px){.jig-workspace{grid-template-columns:minmax(0,1fr) 238px;gap:12px}.jig-stage,.jig-card{padding:12px}.jig-tray{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){.jig-heading{flex-direction:column;align-items:start;gap:4px;margin-bottom:14px}.jig-workspace{display:flex;flex-direction:column}.jig-stage,.jig-card{width:100%}.jig-sidebar{display:contents}.jig-progress-card{order:-2}.jig-reference{order:-1;display:grid;grid-template-columns:84px minmax(0,1fr);align-items:center;gap:6px 12px}.jig-reference img{grid-column:1;grid-row:1/4;margin:0}.jig-reference .jig-card-heading,.jig-reference .button,.jig-reference p{grid-column:2;margin:0}.jig-tray{grid-template-columns:repeat(4,minmax(0,1fr))}.jig-status{min-height:0}.jig-game .back{margin-bottom:8px}}
+@media(max-width:360px){.jig-toolbar{align-items:start;flex-direction:column}.jig-actions{justify-content:start;width:100%}.jig-tray{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){#jigsaw-progress::-webkit-progress-value{transition:none}}
+
+@media(max-width:650px){.jig-tray-panel{order:1}.jig-help{order:2}.jig-stage{order:0}}

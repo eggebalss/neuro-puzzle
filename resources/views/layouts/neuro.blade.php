@@ -18,7 +18,7 @@
         <div class="shell nav">
             <a class="brand" href="{{ route('home') }}">
                 <svg viewBox="0 0 40 40" width="39" height="39" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="11" fill="#dce7c8"/><path d="M10 10h8v4a3 3 0 1 0 6 0v-4h6v8h-3a3 3 0 1 0 0 6h3v6h-9v-3a3 3 0 1 0-6 0v3h-5V21h3a3 3 0 1 0 0-6h-3z" fill="#344e39"/></svg>
-                <span>neuro<span class="brand-accent">puzzle</span><small>ruang bermain & belajar</small></span>
+                <span>Neu<span class="brand-accent">lizzle</span><small>Neuro-Literacy Puzzle</small></span>
             </a>
             <nav aria-label="Navigasi utama" class="nav-links">
                 <a href="{{ route('home') }}" @if(request()->routeIs('home')) aria-current="page" @endif>Beranda</a>
@@ -29,6 +29,6 @@
         </div>
     </header>
     <main id="main" class="shell main" tabindex="-1">@yield('content')</main>
-    <footer class="site-footer shell"><span>Neuro-Puzzle</span><span>Belajar satu potongan setiap hari. · <a href="{{ route('admin.login') }}">Pengelola</a></span></footer>
+    <footer class="site-footer shell"><span>Neulizzle</span><span>Belajar satu potongan setiap hari. · <a href="{{ route('admin.login') }}">Pengelola</a></span></footer>
 </body>
 </html>

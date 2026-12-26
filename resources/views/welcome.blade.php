@@ -3,7 +3,7 @@
 @section('content')
 <section class="home-spread">
     <div class="home-copy">
-        <p class="home-edition"><span>NEURO-PUZZLE</span><span>Buku aktivitas / 01</span></p>
+        <p class="home-edition"><span>Neulizzle</span><span>Buku aktivitas / 01</span></p>
         <h1>Temukan dunia,<br><em>satu potongan</em><br>setiap kali.</h1>
         <p class="intro">Susun gambar, kenali kata, dan temukan cerita di balik benda-benda di sekitarmu.</p>
         @if(session('player_name'))
